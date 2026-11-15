@@ -50,3 +50,39 @@ Here is a concrete, ordered roadmap.
 Start with a few hundred GoL examples of each class and the clustering check; that single experiment decides whether you stay with pure Life patterns or move to continuous biomass fields. The rest of the pipeline stays the same, so the pivot is cheap.
 
 If you want code sketches for the GoL simulator + feature extraction, the clustering script, or a minimal biomass reaction-diffusion generator, say which piece to expand first.
+
+
+---
+How to generate 10k data points/videos:
+For 10,000 datapoints, treat a datapoint as one saved simulation state—not one video. Use known Lenia rule/seed pairs as the starting library, then generate controlled variants.
+
+The key source is the original Lenia repository’s `Python/found` and `animals.json` collections, which contain known organisms and parameters. The multi-kernel extension is specifically where self-replicators were reported, so use its exact rule format rather than only changing the single combined kernel in the current script. [Original Lenia source](https://github.com/Chakazul/Lenia), [multi-kernel self-replicator history](https://github.com/Chakazul/chakazul.github.io/blob/master/lenia.html#L1988-L1994)
+
+A practical 10,000-state recipe:
+
+| Dimension | Count | Notes |
+|---|---:|---|
+| Known replicator / organism seeds | 20 | Include multi-kernel replicators plus stable, non-replicating controls |
+| Safe variants per seed | 25 | Rotation, reflection, translation, 1–3% cell noise, small parameter jitter |
+| Time samples per run | 20 | Sample after a warm-up, evenly over the organism’s active lifetime |
+| Total | 10,000 | 20 × 25 × 20 |
+
+For each run, save:
+
+- `state`: float32 grid, preferably `.npz` rather than rendered pixels
+- `rule`: kernel peaks/radii/weights, `mu`, `sigma`, `dt`, channel count
+- `seed_id`, `run_id`, RNG seed, transform and perturbation parameters
+- `step`, mass, component count, and an optional label such as `replicator`, `stable`, `dies`, or `explodes`
+
+Use a simulation filter before accepting frames:
+
+1. Warm up for 100–300 steps.
+2. Reject empty, saturated, or boundary-dominated states.
+3. For replicators, retain runs where mass/component count increases but stays below a chosen ceiling.
+4. Save 20 temporally spaced states from the accepted run.
+
+Important: split train/validation/test by original seed lineage, not random frames. Otherwise near-identical rotations and adjacent time steps leak across splits and inflate results.
+
+The current generator is a useful population-video baseline, but it merges three rings into one kernel. Faithful known-replicator data needs the LeniaNDK-style update: calculate each kernel’s potential and growth separately, then combine their weighted growth fields. The original project notes that discovered organisms are fuzzy and may not persist indefinitely, so acceptance filtering is essential. [Lenia persistence discussion](https://content.wolfram.com/sites/13/2019/10/28-3-1.pdf)
+
+A good initial class balance is 5,000 replicator-family states, 2,500 other persistent Lenia organisms, and 2,500 transient/failed controls.
