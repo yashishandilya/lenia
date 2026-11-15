@@ -1,0 +1,12 @@
+{
+  "starter": "colony",
+  "random_seed": 0,
+  "frames": 300,
+  "size": 128,
+  "fps": 30,
+  "kernel": "bump4",
+  "radius": 13,
+  "mu": 0.15,
+  "sigma": 0.017,
+  "dt": 0.1
+}
