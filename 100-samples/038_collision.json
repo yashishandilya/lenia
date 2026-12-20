@@ -1,0 +1,27 @@
+{
+  "family": "aquarium",
+  "scene": "aqua_collision",
+  "layout": "collision",
+  "initial_units": 2,
+  "positions": [
+    [
+      92,
+      70
+    ],
+    [
+      85,
+      120
+    ]
+  ],
+  "rotations": [
+    -129,
+    51
+  ],
+  "size": 192,
+  "frames": 300,
+  "fps": 30,
+  "steps_per_frame": 3,
+  "seed": 47038,
+  "view": "rgb",
+  "file": "038_collision.mp4"
+}

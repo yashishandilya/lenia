@@ -13,34 +13,45 @@ DATA = "eJy1V8tu5DYQ/JVAZ4Hg+zGfEezNmIPXGCRBbB/s5BAs9t8XXWRTFEVKCZD1wGPani41q4vV
 P = json.loads(zlib.decompress(base64.b64decode(DATA)))
 
 
-def fft_kernels(size):
+def fft_kernels(size, rule=P):
     y, x = np.ogrid[-size // 2:size - size // 2, -size // 2:size - size // 2]
     d = np.hypot(x, y)
     out = []
-    for k in P["kernels"]:
-        u = d * len(k["b"]) / P["R"] / k["r"]
+    for k in rule["kernels"]:
+        u = d * len(k["b"]) / rule["R"] / k["r"]
         ring = np.array(k["b"])[np.minimum(u.astype(int), len(k["b"]) - 1)]
-        q = np.exp(-((u % 1 - .5) / .15) ** 2 / 2) * ring * (u < len(k["b"]))
+        x = u % 1
+        if rule.get("kernel_core") == "bump":
+            mask = (x > 0) & (x < 1)
+            core = np.zeros_like(x)
+            core[mask] = np.exp(4 - 1 / (x[mask] * (1 - x[mask])))
+        else:
+            core = np.exp(-((x - .5) / .15) ** 2 / 2)
+        q = core * ring * (u < len(k["b"]))
         out.append(np.fft.fft2(np.fft.ifftshift(q / q.sum())))
     return np.stack(out, axis=2)
 
 
-def start(size):
-    a = np.zeros((size, size, 3))
-    cells = np.array(P["cells"]).transpose(1, 2, 0)
+def start(size, rule=P):
+    a = np.zeros((size, size, rule.get("channels", len(rule["cells"]))))
+    cells = np.array(rule["cells"]).transpose(1, 2, 0)
     h, w = cells.shape[:2]
     a[size // 2 - h // 2:size // 2 - h // 2 + h, size // 2 - w // 2:size // 2 - w // 2 + w] = cells
     return a
 
 
-def step(a, kernels):
-    source = [k["c0"] for k in P["kernels"]]
-    target = [k["c1"] for k in P["kernels"]]
+def step(a, kernels, rule=P):
+    source = [k["c0"] for k in rule["kernels"]]
+    target = [k["c1"] for k in rule["kernels"]]
     u = np.fft.ifft2(np.fft.fft2(a, axes=(0, 1))[:, :, source] * kernels, axes=(0, 1)).real
-    g = (2 * np.exp(-((u - [k["m"] for k in P["kernels"]]) / [k["s"] for k in P["kernels"]]) ** 2 / 2) - 1) * [k["h"] for k in P["kernels"]]
+    g = (2 * np.exp(-((u - [k["m"] for k in rule["kernels"]]) / [k["s"] for k in rule["kernels"]]) ** 2 / 2) - 1) * [k["h"] for k in rule["kernels"]]
     change = np.zeros_like(a)
     np.add.at(change, (slice(None), slice(None), target), g)
-    return np.clip(a + change / P["T"], 0, 1)
+    if rule.get("update_mode") == "weighted":
+        weight = np.zeros(a.shape[2])
+        np.add.at(weight, target, [k["h"] for k in rule["kernels"]])
+        change /= np.maximum(weight, 1)[None, None]
+    return np.clip(a + change / rule["T"], 0, 1)
 
 
 def frame(a, i, view):

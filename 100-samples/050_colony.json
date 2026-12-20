@@ -1,0 +1,37 @@
+{
+  "family": "aquarium",
+  "scene": "aqua_colony",
+  "layout": "circle",
+  "initial_units": 4,
+  "positions": [
+    [
+      123,
+      96
+    ],
+    [
+      95,
+      124
+    ],
+    [
+      67,
+      96
+    ],
+    [
+      95,
+      68
+    ]
+  ],
+  "rotations": [
+    270,
+    90,
+    180,
+    0
+  ],
+  "size": 192,
+  "frames": 300,
+  "fps": 30,
+  "steps_per_frame": 5,
+  "seed": 47050,
+  "view": "rgb",
+  "file": "050_colony.mp4"
+}

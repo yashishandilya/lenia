@@ -1,0 +1,15 @@
+{
+  "id": "aquarium_k12_r_102",
+  "parent": "aquarium_base.json",
+  "overrides": [
+    {
+      "kernel": 12,
+      "field": "r",
+      "value": 0.7344
+    }
+  ],
+  "family": "aquarium",
+  "source": "local discovery",
+  "expected_behavior": "screen",
+  "channels": 3
+}

@@ -1,0 +1,385 @@
+{
+  "id": "081_aquarium_k13_h_102_canonical",
+  "class": "failure_control",
+  "rule_id": "aquarium_k13_h_102",
+  "scenario": "canonical",
+  "seed": 1080,
+  "manual_label": "pending",
+  "size": 192,
+  "steps": 800,
+  "frames": 80,
+  "fps": 15,
+  "sample_every": 10,
+  "outcome": "active",
+  "measurements": [
+    {
+      "step": 0,
+      "mass": 116.9,
+      "area": 238,
+      "area_fraction": 0.00646,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 20,
+      "mass": 116.06,
+      "area": 236,
+      "area_fraction": 0.0064,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 40,
+      "mass": 235.314,
+      "area": 454,
+      "area_fraction": 0.01232,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 60,
+      "mass": 230.353,
+      "area": 489,
+      "area_fraction": 0.01326,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 80,
+      "mass": 237.859,
+      "area": 478,
+      "area_fraction": 0.01297,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 100,
+      "mass": 234.371,
+      "area": 501,
+      "area_fraction": 0.01359,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 120,
+      "mass": 247.811,
+      "area": 512,
+      "area_fraction": 0.01389,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 140,
+      "mass": 243.882,
+      "area": 522,
+      "area_fraction": 0.01416,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 160,
+      "mass": 241.575,
+      "area": 522,
+      "area_fraction": 0.01416,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 180,
+      "mass": 243.565,
+      "area": 505,
+      "area_fraction": 0.0137,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 200,
+      "mass": 245.002,
+      "area": 514,
+      "area_fraction": 0.01394,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 220,
+      "mass": 246.575,
+      "area": 529,
+      "area_fraction": 0.01435,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 240,
+      "mass": 242.228,
+      "area": 512,
+      "area_fraction": 0.01389,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 260,
+      "mass": 247.009,
+      "area": 515,
+      "area_fraction": 0.01397,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 280,
+      "mass": 245.587,
+      "area": 530,
+      "area_fraction": 0.01438,
+      "components": 2,
+      "edge_mass": 14.177,
+      "edge_fraction": 0.05773
+    },
+    {
+      "step": 300,
+      "mass": 240.937,
+      "area": 509,
+      "area_fraction": 0.01381,
+      "components": 3,
+      "edge_mass": 162.07,
+      "edge_fraction": 0.67266
+    },
+    {
+      "step": 320,
+      "mass": 240.997,
+      "area": 515,
+      "area_fraction": 0.01397,
+      "components": 4,
+      "edge_mass": 147.665,
+      "edge_fraction": 0.61273
+    },
+    {
+      "step": 340,
+      "mass": 245.937,
+      "area": 521,
+      "area_fraction": 0.01413,
+      "components": 2,
+      "edge_mass": 20.328,
+      "edge_fraction": 0.08265
+    },
+    {
+      "step": 360,
+      "mass": 244.511,
+      "area": 513,
+      "area_fraction": 0.01392,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 380,
+      "mass": 247.27,
+      "area": 524,
+      "area_fraction": 0.01421,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 400,
+      "mass": 246.198,
+      "area": 521,
+      "area_fraction": 0.01413,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 420,
+      "mass": 247.409,
+      "area": 526,
+      "area_fraction": 0.01427,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 440,
+      "mass": 245.477,
+      "area": 524,
+      "area_fraction": 0.01421,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 460,
+      "mass": 244.212,
+      "area": 521,
+      "area_fraction": 0.01413,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 480,
+      "mass": 242.134,
+      "area": 517,
+      "area_fraction": 0.01402,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 500,
+      "mass": 244.76,
+      "area": 516,
+      "area_fraction": 0.014,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 520,
+      "mass": 244.56,
+      "area": 525,
+      "area_fraction": 0.01424,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 540,
+      "mass": 242.804,
+      "area": 522,
+      "area_fraction": 0.01416,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 560,
+      "mass": 242.299,
+      "area": 509,
+      "area_fraction": 0.01381,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 580,
+      "mass": 246.34,
+      "area": 525,
+      "area_fraction": 0.01424,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 600,
+      "mass": 238.795,
+      "area": 504,
+      "area_fraction": 0.01367,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 620,
+      "mass": 243.787,
+      "area": 511,
+      "area_fraction": 0.01386,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 640,
+      "mass": 244.995,
+      "area": 523,
+      "area_fraction": 0.01419,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 660,
+      "mass": 243.996,
+      "area": 517,
+      "area_fraction": 0.01402,
+      "components": 2,
+      "edge_mass": 25.159,
+      "edge_fraction": 0.10311
+    },
+    {
+      "step": 680,
+      "mass": 247.145,
+      "area": 525,
+      "area_fraction": 0.01424,
+      "components": 3,
+      "edge_mass": 135.825,
+      "edge_fraction": 0.54958
+    },
+    {
+      "step": 700,
+      "mass": 243.881,
+      "area": 515,
+      "area_fraction": 0.01397,
+      "components": 4,
+      "edge_mass": 165.492,
+      "edge_fraction": 0.67858
+    },
+    {
+      "step": 720,
+      "mass": 246.447,
+      "area": 526,
+      "area_fraction": 0.01427,
+      "components": 2,
+      "edge_mass": 108.306,
+      "edge_fraction": 0.43947
+    },
+    {
+      "step": 740,
+      "mass": 247.03,
+      "area": 531,
+      "area_fraction": 0.0144,
+      "components": 3,
+      "edge_mass": 53.335,
+      "edge_fraction": 0.2159
+    },
+    {
+      "step": 760,
+      "mass": 243.34,
+      "area": 520,
+      "area_fraction": 0.01411,
+      "components": 2,
+      "edge_mass": 17.613,
+      "edge_fraction": 0.07238
+    },
+    {
+      "step": 780,
+      "mass": 245.566,
+      "area": 531,
+      "area_fraction": 0.0144,
+      "components": 2,
+      "edge_mass": 1.607,
+      "edge_fraction": 0.00654
+    },
+    {
+      "step": 800,
+      "mass": 245.198,
+      "area": 520,
+      "area_fraction": 0.01411,
+      "components": 2,
+      "edge_mass": 66.195,
+      "edge_fraction": 0.26997
+    }
+  ]
+}

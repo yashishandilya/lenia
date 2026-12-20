@@ -1,0 +1,27 @@
+{
+  "family": "aquarium",
+  "scene": "aqua_pair",
+  "layout": "pair",
+  "initial_units": 2,
+  "positions": [
+    [
+      120,
+      112
+    ],
+    [
+      144,
+      136
+    ]
+  ],
+  "rotations": [
+    270,
+    180
+  ],
+  "size": 256,
+  "frames": 300,
+  "fps": 30,
+  "steps_per_frame": 5,
+  "seed": 47033,
+  "view": "rgb",
+  "file": "033_pair.mp4"
+}

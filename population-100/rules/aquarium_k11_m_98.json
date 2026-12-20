@@ -1,0 +1,15 @@
+{
+  "id": "aquarium_k11_m_98",
+  "parent": "aquarium_base.json",
+  "overrides": [
+    {
+      "kernel": 11,
+      "field": "m",
+      "value": 0.4665
+    }
+  ],
+  "family": "aquarium",
+  "source": "local discovery",
+  "expected_behavior": "screen",
+  "channels": 3
+}

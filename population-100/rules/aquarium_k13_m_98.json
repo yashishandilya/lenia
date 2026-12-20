@@ -1,0 +1,16 @@
+{
+  "id": "aquarium_k13_m_98",
+  "parent": "aquarium_base.json",
+  "description": "Kernel 13 growth center reduced by 2%.",
+  "overrides": [
+    {
+      "kernel": 13,
+      "field": "m",
+      "value": 0.2568
+    }
+  ],
+  "family": "aquarium",
+  "source": "local discovery",
+  "expected_behavior": "screen",
+  "channels": 3
+}

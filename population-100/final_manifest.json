@@ -1,0 +1,802 @@
+[
+  {
+    "id": "001_aquarium_base_canonical",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "canonical",
+    "seed": 1000,
+    "manual_label": "pending"
+  },
+  {
+    "id": "002_aquarium_base_rotation",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "rotation",
+    "seed": 1001,
+    "manual_label": "pending"
+  },
+  {
+    "id": "003_aquarium_base_reflection",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "reflection",
+    "seed": 1002,
+    "manual_label": "pending"
+  },
+  {
+    "id": "004_aquarium_base_noise",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "noise",
+    "seed": 1003,
+    "manual_label": "pending"
+  },
+  {
+    "id": "005_aquarium_base_close_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "close_pair",
+    "seed": 1004,
+    "manual_label": "pending"
+  },
+  {
+    "id": "006_aquarium_base_far_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "far_pair",
+    "seed": 1005,
+    "manual_label": "pending"
+  },
+  {
+    "id": "007_aquarium_base_sparse_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "sparse_colony",
+    "seed": 1006,
+    "manual_label": "pending"
+  },
+  {
+    "id": "008_aquarium_base_dense_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "dense_colony",
+    "seed": 1007,
+    "manual_label": "pending"
+  },
+  {
+    "id": "009_aquarium_base_rotated_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "rotated_pair",
+    "seed": 1008,
+    "manual_label": "pending"
+  },
+  {
+    "id": "010_aquarium_base_reflected_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_base",
+    "scenario": "reflected_colony",
+    "seed": 1009,
+    "manual_label": "pending"
+  },
+  {
+    "id": "011_aquarium_k13_r_102_canonical",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "canonical",
+    "seed": 1010,
+    "manual_label": "pending"
+  },
+  {
+    "id": "012_aquarium_k13_r_102_rotation",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "rotation",
+    "seed": 1011,
+    "manual_label": "pending"
+  },
+  {
+    "id": "013_aquarium_k13_r_102_reflection",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "reflection",
+    "seed": 1012,
+    "manual_label": "pending"
+  },
+  {
+    "id": "014_aquarium_k13_r_102_noise",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "noise",
+    "seed": 1013,
+    "manual_label": "pending"
+  },
+  {
+    "id": "015_aquarium_k13_r_102_close_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "close_pair",
+    "seed": 1014,
+    "manual_label": "pending"
+  },
+  {
+    "id": "016_aquarium_k13_r_102_far_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "far_pair",
+    "seed": 1015,
+    "manual_label": "pending"
+  },
+  {
+    "id": "017_aquarium_k13_r_102_sparse_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "sparse_colony",
+    "seed": 1016,
+    "manual_label": "pending"
+  },
+  {
+    "id": "018_aquarium_k13_r_102_dense_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "dense_colony",
+    "seed": 1017,
+    "manual_label": "pending"
+  },
+  {
+    "id": "019_aquarium_k13_r_102_rotated_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "rotated_pair",
+    "seed": 1018,
+    "manual_label": "pending"
+  },
+  {
+    "id": "020_aquarium_k13_r_102_reflected_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_r_102",
+    "scenario": "reflected_colony",
+    "seed": 1019,
+    "manual_label": "pending"
+  },
+  {
+    "id": "021_aquarium_k13_m_98_canonical",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "canonical",
+    "seed": 1020,
+    "manual_label": "pending"
+  },
+  {
+    "id": "022_aquarium_k13_m_98_rotation",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "rotation",
+    "seed": 1021,
+    "manual_label": "pending"
+  },
+  {
+    "id": "023_aquarium_k13_m_98_reflection",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "reflection",
+    "seed": 1022,
+    "manual_label": "pending"
+  },
+  {
+    "id": "024_aquarium_k13_m_98_noise",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "noise",
+    "seed": 1023,
+    "manual_label": "pending"
+  },
+  {
+    "id": "025_aquarium_k13_m_98_close_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "close_pair",
+    "seed": 1024,
+    "manual_label": "pending"
+  },
+  {
+    "id": "026_aquarium_k13_m_98_far_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "far_pair",
+    "seed": 1025,
+    "manual_label": "pending"
+  },
+  {
+    "id": "027_aquarium_k13_m_98_sparse_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "sparse_colony",
+    "seed": 1026,
+    "manual_label": "pending"
+  },
+  {
+    "id": "028_aquarium_k13_m_98_dense_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "dense_colony",
+    "seed": 1027,
+    "manual_label": "pending"
+  },
+  {
+    "id": "029_aquarium_k13_m_98_rotated_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "rotated_pair",
+    "seed": 1028,
+    "manual_label": "pending"
+  },
+  {
+    "id": "030_aquarium_k13_m_98_reflected_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_98",
+    "scenario": "reflected_colony",
+    "seed": 1029,
+    "manual_label": "pending"
+  },
+  {
+    "id": "031_aquarium_k13_m_102_canonical",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "canonical",
+    "seed": 1030,
+    "manual_label": "pending"
+  },
+  {
+    "id": "032_aquarium_k13_m_102_rotation",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "rotation",
+    "seed": 1031,
+    "manual_label": "pending"
+  },
+  {
+    "id": "033_aquarium_k13_m_102_reflection",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "reflection",
+    "seed": 1032,
+    "manual_label": "pending"
+  },
+  {
+    "id": "034_aquarium_k13_m_102_noise",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "noise",
+    "seed": 1033,
+    "manual_label": "pending"
+  },
+  {
+    "id": "035_aquarium_k13_m_102_close_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "close_pair",
+    "seed": 1034,
+    "manual_label": "pending"
+  },
+  {
+    "id": "036_aquarium_k13_m_102_far_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "far_pair",
+    "seed": 1035,
+    "manual_label": "pending"
+  },
+  {
+    "id": "037_aquarium_k13_m_102_sparse_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "sparse_colony",
+    "seed": 1036,
+    "manual_label": "pending"
+  },
+  {
+    "id": "038_aquarium_k13_m_102_dense_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "dense_colony",
+    "seed": 1037,
+    "manual_label": "pending"
+  },
+  {
+    "id": "039_aquarium_k13_m_102_rotated_pair",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "rotated_pair",
+    "seed": 1038,
+    "manual_label": "pending"
+  },
+  {
+    "id": "040_aquarium_k13_m_102_reflected_colony",
+    "class": "active_population",
+    "rule_id": "aquarium_k13_m_102",
+    "scenario": "reflected_colony",
+    "seed": 1039,
+    "manual_label": "pending"
+  },
+  {
+    "id": "041_official_found_94_canonical",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "canonical",
+    "seed": 1040,
+    "manual_label": "pending"
+  },
+  {
+    "id": "042_official_found_94_rotation",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "rotation",
+    "seed": 1041,
+    "manual_label": "pending"
+  },
+  {
+    "id": "043_official_found_94_reflection",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "reflection",
+    "seed": 1042,
+    "manual_label": "pending"
+  },
+  {
+    "id": "044_official_found_94_noise",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "noise",
+    "seed": 1043,
+    "manual_label": "pending"
+  },
+  {
+    "id": "045_official_found_94_close_pair",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "close_pair",
+    "seed": 1044,
+    "manual_label": "pending"
+  },
+  {
+    "id": "046_official_found_94_far_pair",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "far_pair",
+    "seed": 1045,
+    "manual_label": "pending"
+  },
+  {
+    "id": "047_official_found_94_sparse_colony",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "sparse_colony",
+    "seed": 1046,
+    "manual_label": "pending"
+  },
+  {
+    "id": "048_official_found_94_dense_colony",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "dense_colony",
+    "seed": 1047,
+    "manual_label": "pending"
+  },
+  {
+    "id": "049_official_found_94_rotated_pair",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "rotated_pair",
+    "seed": 1048,
+    "manual_label": "pending"
+  },
+  {
+    "id": "050_official_found_94_reflected_colony",
+    "class": "active_population",
+    "rule_id": "official_found_94",
+    "scenario": "reflected_colony",
+    "seed": 1049,
+    "manual_label": "pending"
+  },
+  {
+    "id": "051_official_found_134_canonical",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "canonical",
+    "seed": 1050,
+    "manual_label": "pending"
+  },
+  {
+    "id": "052_official_found_134_rotation",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "rotation",
+    "seed": 1051,
+    "manual_label": "pending"
+  },
+  {
+    "id": "053_official_found_134_reflection",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "reflection",
+    "seed": 1052,
+    "manual_label": "pending"
+  },
+  {
+    "id": "054_official_found_134_noise",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "noise",
+    "seed": 1053,
+    "manual_label": "pending"
+  },
+  {
+    "id": "055_official_found_134_close_pair",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "close_pair",
+    "seed": 1054,
+    "manual_label": "pending"
+  },
+  {
+    "id": "056_official_found_134_far_pair",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "far_pair",
+    "seed": 1055,
+    "manual_label": "pending"
+  },
+  {
+    "id": "057_official_found_134_sparse_colony",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "sparse_colony",
+    "seed": 1056,
+    "manual_label": "pending"
+  },
+  {
+    "id": "058_official_found_134_dense_colony",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "dense_colony",
+    "seed": 1057,
+    "manual_label": "pending"
+  },
+  {
+    "id": "059_official_found_134_rotated_pair",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "rotated_pair",
+    "seed": 1058,
+    "manual_label": "pending"
+  },
+  {
+    "id": "060_official_found_134_reflected_colony",
+    "class": "active_population",
+    "rule_id": "official_found_134",
+    "scenario": "reflected_colony",
+    "seed": 1059,
+    "manual_label": "pending"
+  },
+  {
+    "id": "061_aquarium_k12_r_98_canonical",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k12_r_98",
+    "scenario": "canonical",
+    "seed": 1060,
+    "manual_label": "pending"
+  },
+  {
+    "id": "062_aquarium_k12_r_98_noise",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k12_r_98",
+    "scenario": "noise",
+    "seed": 1061,
+    "manual_label": "pending"
+  },
+  {
+    "id": "063_aquarium_k12_r_98_close_pair",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k12_r_98",
+    "scenario": "close_pair",
+    "seed": 1062,
+    "manual_label": "pending"
+  },
+  {
+    "id": "064_aquarium_k12_r_98_sparse_colony",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k12_r_98",
+    "scenario": "sparse_colony",
+    "seed": 1063,
+    "manual_label": "pending"
+  },
+  {
+    "id": "065_aquarium_k12_r_98_dense_colony",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k12_r_98",
+    "scenario": "dense_colony",
+    "seed": 1064,
+    "manual_label": "pending"
+  },
+  {
+    "id": "066_aquarium_k14_m_102_canonical",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k14_m_102",
+    "scenario": "canonical",
+    "seed": 1065,
+    "manual_label": "pending"
+  },
+  {
+    "id": "067_aquarium_k14_m_102_noise",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k14_m_102",
+    "scenario": "noise",
+    "seed": 1066,
+    "manual_label": "pending"
+  },
+  {
+    "id": "068_aquarium_k14_m_102_close_pair",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k14_m_102",
+    "scenario": "close_pair",
+    "seed": 1067,
+    "manual_label": "pending"
+  },
+  {
+    "id": "069_aquarium_k14_m_102_sparse_colony",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k14_m_102",
+    "scenario": "sparse_colony",
+    "seed": 1068,
+    "manual_label": "pending"
+  },
+  {
+    "id": "070_aquarium_k14_m_102_dense_colony",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k14_m_102",
+    "scenario": "dense_colony",
+    "seed": 1069,
+    "manual_label": "pending"
+  },
+  {
+    "id": "071_official_found_139_canonical",
+    "class": "persistent_control",
+    "rule_id": "official_found_139",
+    "scenario": "canonical",
+    "seed": 1070,
+    "manual_label": "pending"
+  },
+  {
+    "id": "072_official_found_139_noise",
+    "class": "persistent_control",
+    "rule_id": "official_found_139",
+    "scenario": "noise",
+    "seed": 1071,
+    "manual_label": "pending"
+  },
+  {
+    "id": "073_official_found_139_close_pair",
+    "class": "persistent_control",
+    "rule_id": "official_found_139",
+    "scenario": "close_pair",
+    "seed": 1072,
+    "manual_label": "pending"
+  },
+  {
+    "id": "074_official_found_139_sparse_colony",
+    "class": "persistent_control",
+    "rule_id": "official_found_139",
+    "scenario": "sparse_colony",
+    "seed": 1073,
+    "manual_label": "pending"
+  },
+  {
+    "id": "075_official_found_139_dense_colony",
+    "class": "persistent_control",
+    "rule_id": "official_found_139",
+    "scenario": "dense_colony",
+    "seed": 1074,
+    "manual_label": "pending"
+  },
+  {
+    "id": "076_aquarium_k15_m_102_canonical",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k15_m_102",
+    "scenario": "canonical",
+    "seed": 1075,
+    "manual_label": "pending"
+  },
+  {
+    "id": "077_aquarium_k15_m_102_noise",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k15_m_102",
+    "scenario": "noise",
+    "seed": 1076,
+    "manual_label": "pending"
+  },
+  {
+    "id": "078_aquarium_k15_m_102_close_pair",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k15_m_102",
+    "scenario": "close_pair",
+    "seed": 1077,
+    "manual_label": "pending"
+  },
+  {
+    "id": "079_aquarium_k15_m_102_sparse_colony",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k15_m_102",
+    "scenario": "sparse_colony",
+    "seed": 1078,
+    "manual_label": "pending"
+  },
+  {
+    "id": "080_aquarium_k15_m_102_dense_colony",
+    "class": "persistent_control",
+    "rule_id": "aquarium_k15_m_102",
+    "scenario": "dense_colony",
+    "seed": 1079,
+    "manual_label": "pending"
+  },
+  {
+    "id": "081_aquarium_k13_h_102_canonical",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_h_102",
+    "scenario": "canonical",
+    "seed": 1080,
+    "manual_label": "pending"
+  },
+  {
+    "id": "082_aquarium_k13_h_102_noise",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_h_102",
+    "scenario": "noise",
+    "seed": 1081,
+    "manual_label": "pending"
+  },
+  {
+    "id": "083_aquarium_k13_h_102_close_pair",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_h_102",
+    "scenario": "close_pair",
+    "seed": 1082,
+    "manual_label": "pending"
+  },
+  {
+    "id": "084_aquarium_k13_h_102_dense_colony",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_h_102",
+    "scenario": "dense_colony",
+    "seed": 1083,
+    "manual_label": "pending"
+  },
+  {
+    "id": "085_aquarium_k13_r_98_canonical",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_r_98",
+    "scenario": "canonical",
+    "seed": 1084,
+    "manual_label": "pending"
+  },
+  {
+    "id": "086_aquarium_k13_r_98_noise",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_r_98",
+    "scenario": "noise",
+    "seed": 1085,
+    "manual_label": "pending"
+  },
+  {
+    "id": "087_aquarium_k13_r_98_close_pair",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_r_98",
+    "scenario": "close_pair",
+    "seed": 1086,
+    "manual_label": "pending"
+  },
+  {
+    "id": "088_aquarium_k13_r_98_dense_colony",
+    "class": "failure_control",
+    "rule_id": "aquarium_k13_r_98",
+    "scenario": "dense_colony",
+    "seed": 1087,
+    "manual_label": "pending"
+  },
+  {
+    "id": "089_aquarium_k11_m_102_canonical",
+    "class": "failure_control",
+    "rule_id": "aquarium_k11_m_102",
+    "scenario": "canonical",
+    "seed": 1088,
+    "manual_label": "pending"
+  },
+  {
+    "id": "090_aquarium_k11_m_102_noise",
+    "class": "failure_control",
+    "rule_id": "aquarium_k11_m_102",
+    "scenario": "noise",
+    "seed": 1089,
+    "manual_label": "pending"
+  },
+  {
+    "id": "091_aquarium_k11_m_102_close_pair",
+    "class": "failure_control",
+    "rule_id": "aquarium_k11_m_102",
+    "scenario": "close_pair",
+    "seed": 1090,
+    "manual_label": "pending"
+  },
+  {
+    "id": "092_aquarium_k11_m_102_dense_colony",
+    "class": "failure_control",
+    "rule_id": "aquarium_k11_m_102",
+    "scenario": "dense_colony",
+    "seed": 1091,
+    "manual_label": "pending"
+  },
+  {
+    "id": "093_aquarium_k12_m_102_canonical",
+    "class": "failure_control",
+    "rule_id": "aquarium_k12_m_102",
+    "scenario": "canonical",
+    "seed": 1092,
+    "manual_label": "pending"
+  },
+  {
+    "id": "094_aquarium_k12_m_102_noise",
+    "class": "failure_control",
+    "rule_id": "aquarium_k12_m_102",
+    "scenario": "noise",
+    "seed": 1093,
+    "manual_label": "pending"
+  },
+  {
+    "id": "095_aquarium_k12_m_102_close_pair",
+    "class": "failure_control",
+    "rule_id": "aquarium_k12_m_102",
+    "scenario": "close_pair",
+    "seed": 1094,
+    "manual_label": "pending"
+  },
+  {
+    "id": "096_aquarium_k12_m_102_dense_colony",
+    "class": "failure_control",
+    "rule_id": "aquarium_k12_m_102",
+    "scenario": "dense_colony",
+    "seed": 1095,
+    "manual_label": "pending"
+  },
+  {
+    "id": "097_aquarium_k10_r_102_canonical",
+    "class": "failure_control",
+    "rule_id": "aquarium_k10_r_102",
+    "scenario": "canonical",
+    "seed": 1096,
+    "manual_label": "pending"
+  },
+  {
+    "id": "098_aquarium_k10_r_102_noise",
+    "class": "failure_control",
+    "rule_id": "aquarium_k10_r_102",
+    "scenario": "noise",
+    "seed": 1097,
+    "manual_label": "pending"
+  },
+  {
+    "id": "099_aquarium_k10_r_102_close_pair",
+    "class": "failure_control",
+    "rule_id": "aquarium_k10_r_102",
+    "scenario": "close_pair",
+    "seed": 1098,
+    "manual_label": "pending"
+  },
+  {
+    "id": "100_aquarium_k10_r_102_dense_colony",
+    "class": "failure_control",
+    "rule_id": "aquarium_k10_r_102",
+    "scenario": "dense_colony",
+    "seed": 1099,
+    "manual_label": "pending"
+  }
+]

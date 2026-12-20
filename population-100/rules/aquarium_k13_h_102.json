@@ -1,0 +1,16 @@
+{
+  "id": "aquarium_k13_h_102",
+  "parent": "aquarium_base.json",
+  "description": "Kernel 13 growth strength increased by 2%.",
+  "overrides": [
+    {
+      "kernel": 13,
+      "field": "h",
+      "value": 0.4284
+    }
+  ],
+  "family": "aquarium",
+  "source": "local discovery",
+  "expected_behavior": "screen",
+  "channels": 3
+}

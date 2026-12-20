@@ -1,0 +1,11 @@
+{
+  "base_rule": "aquarium_base.json",
+  "candidates": [
+    "aquarium_base",
+    "aquarium_k13_r_98",
+    "aquarium_k13_r_102",
+    "aquarium_k13_m_98",
+    "aquarium_k13_m_102",
+    "aquarium_k13_h_102"
+  ]
+}

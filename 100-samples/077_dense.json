@@ -1,0 +1,57 @@
+{
+  "family": "aquarium",
+  "scene": "aqua_dense",
+  "layout": "random",
+  "initial_units": 8,
+  "positions": [
+    [
+      36,
+      54
+    ],
+    [
+      157,
+      169
+    ],
+    [
+      53,
+      116
+    ],
+    [
+      152,
+      46
+    ],
+    [
+      77,
+      139
+    ],
+    [
+      69,
+      31
+    ],
+    [
+      164,
+      89
+    ],
+    [
+      47,
+      168
+    ]
+  ],
+  "rotations": [
+    180,
+    90,
+    0,
+    90,
+    270,
+    90,
+    270,
+    270
+  ],
+  "size": 192,
+  "frames": 300,
+  "fps": 30,
+  "steps_per_frame": 5,
+  "seed": 47077,
+  "view": "rgb",
+  "file": "077_dense.mp4"
+}

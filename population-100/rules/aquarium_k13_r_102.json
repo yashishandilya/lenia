@@ -1,0 +1,16 @@
+{
+  "id": "aquarium_k13_r_102",
+  "parent": "aquarium_base.json",
+  "description": "Kernel 13 radius increased by 2%.",
+  "overrides": [
+    {
+      "kernel": 13,
+      "field": "r",
+      "value": 0.6936
+    }
+  ],
+  "family": "aquarium",
+  "source": "local discovery",
+  "expected_behavior": "screen",
+  "channels": 3
+}

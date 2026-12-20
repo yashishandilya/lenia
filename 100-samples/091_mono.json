@@ -1,0 +1,27 @@
+{
+  "family": "aquarium",
+  "scene": "multi_ker_density",
+  "layout": "pair",
+  "initial_units": 2,
+  "positions": [
+    [
+      34,
+      63
+    ],
+    [
+      100,
+      63
+    ]
+  ],
+  "rotations": [
+    0,
+    180
+  ],
+  "size": 128,
+  "frames": 300,
+  "fps": 30,
+  "steps_per_frame": 3,
+  "seed": 47091,
+  "view": "mono",
+  "file": "091_mono.mp4"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "001_aquarium_base_canonical",
+  "class": "active_population",
+  "rule_id": "aquarium_base",
+  "scenario": "canonical",
+  "seed": 1000,
+  "manual_label": "pending",
+  "size": 192,
+  "steps": 100,
+  "frames": 10,
+  "fps": 15,
+  "sample_every": 10,
+  "outcome": "active",
+  "measurements": [
+    {
+      "step": 0,
+      "mass": 116.9,
+      "area": 238,
+      "area_fraction": 0.00646,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 20,
+      "mass": 119.58,
+      "area": 242,
+      "area_fraction": 0.00656,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 40,
+      "mass": 255.721,
+      "area": 503,
+      "area_fraction": 0.01364,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 60,
+      "mass": 263.822,
+      "area": 537,
+      "area_fraction": 0.01457,
+      "components": 2,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 80,
+      "mass": 372.599,
+      "area": 794,
+      "area_fraction": 0.02154,
+      "components": 1,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    },
+    {
+      "step": 100,
+      "mass": 412.936,
+      "area": 841,
+      "area_fraction": 0.02281,
+      "components": 3,
+      "edge_mass": 0.0,
+      "edge_fraction": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "candidates": [
+    "aquarium_base", "aquarium_k13_h_102",
+    "aquarium_k10_r_98", "aquarium_k10_r_102", "aquarium_k10_m_98", "aquarium_k10_m_102",
+    "aquarium_k11_r_98", "aquarium_k11_r_102", "aquarium_k11_m_98", "aquarium_k11_m_102",
+    "aquarium_k12_r_98", "aquarium_k12_r_102", "aquarium_k12_m_98", "aquarium_k12_m_102",
+    "aquarium_k13_r_98", "aquarium_k13_r_102", "aquarium_k13_m_98", "aquarium_k13_m_102",
+    "aquarium_k14_r_98", "aquarium_k14_r_102", "aquarium_k14_m_98", "aquarium_k14_m_102",
+    "aquarium_k15_r_98", "aquarium_k15_r_102", "aquarium_k15_m_98", "aquarium_k15_m_102"
+  ]
+}

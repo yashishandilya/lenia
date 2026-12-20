@@ -1,0 +1,22 @@
+{
+  "family": "aquarium",
+  "scene": "aqua_single",
+  "layout": "single",
+  "initial_units": 1,
+  "positions": [
+    [
+      64,
+      68
+    ]
+  ],
+  "rotations": [
+    270
+  ],
+  "size": 128,
+  "frames": 300,
+  "fps": 30,
+  "steps_per_frame": 5,
+  "seed": 47004,
+  "view": "rgb",
+  "file": "004_single.mp4"
+}
